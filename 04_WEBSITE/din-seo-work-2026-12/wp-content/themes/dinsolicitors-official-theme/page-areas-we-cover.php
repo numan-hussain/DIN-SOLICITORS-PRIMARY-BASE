@@ -17,9 +17,9 @@ get_template_part(
 	null,
 	array(
 		'crumbs'   => array( array( 'Home', home_url( '/' ) ), array( 'Areas We Cover', '' ) ),
-		'eyebrow'  => 'England &amp; Wales',
+		'eyebrow'  => 'England & Wales',
 		'h1'       => 'Areas We Cover',
-		'subtitle' => 'No Win No Fee solicitors for people across England &amp; Wales',
+		'subtitle' => 'No Win No Fee solicitors for people across England & Wales',
 		'cta_title' => 'Free, no-obligation eligibility check',
 		'cta_text'  => 'Tell us what happened and we’ll tell you, honestly, whether you can claim. No Win No Fee: nothing to pay upfront.',
 		'desc'     => 'Din Solicitors is based in Halifax, West Yorkshire, and acts for clients in towns and cities across <strong>England &amp; Wales</strong>: housing disrepair, personal injury, road traffic accidents, accidents at work, military claims and debt recovery. Choose your area below.',

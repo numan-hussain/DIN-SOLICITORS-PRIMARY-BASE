@@ -128,6 +128,7 @@ $din_home  = esc_url( home_url( '/' ) );
       <div style="display:flex;flex-direction:column;gap:13px;font-size:14.5px;">
         <a class="din-flink" href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">About Us</a>
         <a class="din-flink" href="<?php echo esc_url( home_url( '/solicitors-halifax/' ) ); ?>">Solicitors in Halifax</a>
+        <a class="din-flink" href="<?php echo esc_url( home_url( '/areas-we-cover/' ) ); ?>">Areas We Cover</a>
         <a class="din-flink" href="<?php echo esc_url( home_url( '/case-studies/' ) ); ?>">Case Results</a>
         <a class="din-flink" href="<?php echo esc_url( home_url( '/testimonials/' ) ); ?>">Testimonials</a>
         <a class="din-flink" href="<?php echo esc_url( home_url( '/news/' ) ); ?>">Insights &amp; News</a>

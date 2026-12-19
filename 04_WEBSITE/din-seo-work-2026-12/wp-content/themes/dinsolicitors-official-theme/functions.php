@@ -59,6 +59,9 @@ require_once get_template_directory() . '/inc/din-whatsapp.php';
 // Housing-disrepair landlord-type landing pages (council / HA / private).
 require_once get_template_directory() . '/inc/din-housing-landlord-pages.php';
 
+// Local "Solicitors in [City]" pages + Areas We Cover hub (19 Dec 2026).
+require_once get_template_directory() . '/inc/din-location-pages.php';
+
 /**
  * Pick a Font Awesome 6 (free, solid) icon for a service by its title.
  * Used for related-service cards (template-parts/service-claim) and elsewhere.

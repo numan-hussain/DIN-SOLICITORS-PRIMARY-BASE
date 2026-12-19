@@ -387,3 +387,23 @@ body.m-lock { overflow: hidden; }
 /* Mobile: sit just above the bottom action bar, full-width minus margins */
 @media (max-width: 760px) { .din-toast-wrap { left: 12px; right: 12px; bottom: 80px; width: auto; max-width: none; } .din-toast { padding: 13px 28px 13px 13px; box-shadow: 0 14px 34px -16px rgba(80, 30, 30, 0.4); } }
 @media (prefers-reduced-motion: reduce) { .din-toast { transition: opacity .4s ease; transform: none; } .din-toast.in { transform: none; } }
+
+/* 2026-12-19 mobile top bar: keep it to one tidy line at every width.
+   The bar's spacing is inline in header.php, so these rules need !important.
+   Wide screens: everything. Below 1180px: drop the opening hours. Below 900px:
+   drop the left-hand trust line and centre rating + phone. Below 340px: stars only. */
+@media (max-width: 1180px) {
+  .tb-hours, .tb-hours + .tb-sep { display: none !important; }
+}
+@media (max-width: 900px) {
+  .topbar-left { display: none !important; }
+  .topbar-inner { justify-content: center !important; flex-wrap: nowrap !important; padding: 7px 16px !important; }
+  .topbar-right { flex-wrap: nowrap !important; white-space: nowrap; gap: 12px !important; }
+  .tb-rating, .tb-phone { white-space: nowrap; }
+}
+@media (max-width: 480px) {
+  .topbar-inner { font-size: 11px !important; letter-spacing: .6px !important; }
+}
+@media (max-width: 340px) {
+  .tb-rating-txt { display: none !important; }
+}
